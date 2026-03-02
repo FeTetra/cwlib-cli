@@ -1,0 +1,10 @@
+[package]
+name = "cwlib-cli"
+version = "0.0.1"
+edition = "2024"
+
+[dependencies]
+cwlib-rs = { git = "https://github.com/FeTetra/cwlib-rs.git" }
+clap = { version = "4.5.60", features = ["derive"] }
+byteorder = "1.5.0"
+hex = "0.4.3"

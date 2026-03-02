@@ -1,0 +1,10 @@
+# Builds
+./target
+
+# Game files
+*.map
+*.farc
+*.raw
+
+# Misc
+*.txt
